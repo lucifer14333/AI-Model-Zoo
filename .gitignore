@@ -1,0 +1,7 @@
+__pycache__/
+*.csv
+*.zip
+*.h5
+*.keras
+*.pth
+.ipynb_checkpoints/
